@@ -41,6 +41,7 @@ Aplicación multiplataforma que permite organizar las tareas de manera sencilla,
 * Añadir sección
 * Mostrar/Ocultar tareas completadas
 
+## Otros
 * Bandeja de entrada
 * Hoy
 * Próximo 7 días
