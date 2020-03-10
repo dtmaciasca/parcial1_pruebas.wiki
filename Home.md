@@ -1,4 +1,4 @@
-# Parcial 1 Pruebas Automaticas:
+# Parcial 1 Pruebas Automáticas:
 
 Presentado por:
 * Ingrid Dayana Romero Melgarejo
