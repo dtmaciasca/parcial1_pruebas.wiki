@@ -7,12 +7,16 @@ Aplicación multiplataforma que permite organizar las tareas de manera sencilla,
 # Contexto ejecución
 
 ## Tiempo disponible para pruebas
-* 
+* 3 horas por personas
 
 ## Recursos del proyecto:
 * Máquina local windows y Mac
 
 ## Objetivos
+* Realizar pruebas E2E de las funcionalidades del aplicativo.
+* Realizar las pruebas en Cypress.
+* Conocer el flujo de las funcionalidades del aplicativo.
+* Construir un suite de pruebas para las pruebas de regresión.
 
 # Funcionalidades a probar
 
