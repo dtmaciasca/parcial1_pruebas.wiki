@@ -1,10 +1,51 @@
 # Descripción
 
+Aplicación multiplataforma que permite organizar las tareas de manera sencilla, ágil y visual. Cuenta con una API, para ser utilizada desde otros proyectos, la cual esta desarrollada en una librería Python. Cuenta con plugins para Chrome, Firefox y Safari e incluso apps que se integran en Outlook o Gmail.
+
+**Página**: https://todoist.com/es/home
+
 # Contexto ejecución
 
-## Tiempo disponible
-## Presupuesto
+## Tiempo disponible para pruebas
+* 
+
+## Recursos del proyecto:
+* Máquina local windows y Mac
+
 ## Objetivos
 
 # Funcionalidades a probar
+
+* Login
+* Registrarse
+
+## Tarea
+* Agregar tarea
+* Añadir tarea rápidamente
+* Agregar subtarea
+* Editar tarea
+* Eliminar tarea
+* Mover al proyecto
+* Programar tarea
+* Prioridad
+
+## Proyecto 
+* Agregar proyecto
+* Editar proyecto
+* Eliminar proyecto
+* Ordenar
+* Añadir sección
+* Mostrar/Ocultar tareas completadas
+
+* Bandeja de entrada
+* Hoy
+* Próximo 7 días
+* Ver notificaciones
+* Buscar rápido
+* Cerrar sesión
+* Visualizar Tu productividad
+
 # Tipos y niveles prueba
+
+**Nivel de prueba:** Pruebas de aceptación 
+**Tipo de prueba:** Pruebas E2E 
