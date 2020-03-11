@@ -7,7 +7,7 @@ Aplicación multiplataforma que permite organizar las tareas de manera sencilla,
 # Contexto ejecución
 
 ## Tiempo disponible para pruebas
-* 3 horas por personas
+* 2 horas por personas
 
 ## Recursos del proyecto:
 * Máquina local windows y Mac
