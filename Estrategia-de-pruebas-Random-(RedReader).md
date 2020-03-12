@@ -26,7 +26,7 @@
 Realizar pruebas aleatoriamente con el siguiente comando:
 
 ~~~
-$ adb shell monkey -p xxx -v 10000
+$ adb shell monkey -p org.quantumbadger.redreader -v 10000
 ~~~
 
 # Tipos y niveles de pruebas
