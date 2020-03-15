@@ -117,3 +117,13 @@
 **Resultado esperado**: Vuelve a la página principal. <br/>
 
 **Resultado obtenido**: Cierra la aplicación inesperadamente.
+
+# 11. No muestra la etiqueta Subscribed Subreddits
+
+## Pasos:
+* Ingresar a la aplicación.
+
+**Resultado esperado**: Ver la etiqueta Subscribed Subreddits. <br/>
+
+**Resultado obtenido**: No muestra la etiqueta Subscribed Subreddits.
+
