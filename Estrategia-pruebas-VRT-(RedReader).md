@@ -5,30 +5,32 @@
 
 ## Tiempo disponible para pruebas: 
 
-* 1.5 horas semanales de 2 personas. 
+* 2.5 horas semanales de 2 personas. 
 
 ## Recursos del proyecto: 
 
 * Máquina local windows y Mac
-* Aplicación VRT
+* Aplicación VRT del taller 6
  
 # Objetivos del proceso de pruebas.
 
-Adquirir conocimiento de las funcionalidades de la aplicación. <br/>
-Realizar pruebas de exploración sistemática/GUI Ripping con la herramienta Droidbot. <br/>
-Realizar pruebas a la versión limpia y a la modifica.<br/>
-Probar la aplicación desde el emulador en un dispositivo.<br/>
+Comparar las imágenes de la versión limpia vs la modificada obtenidas en las pruebas Random. <br/>
+Usar ResembleJs para realizar las pruebas VRT.
+Seleccionar los screenshots a comparar.
 
 # Funcionalidades a probar 
 
-* Ejecución de eventos que siguen una heurística. 
+* Articles
+* Account
+* Themes
+* Settings
+* About
 
 # Tipos y niveles de pruebas
 
 | Nivel de prueba  | Tipo de prueba  |
 |---|---|
-| Pruebas de aceptación   | Pruebas exploratorias  |
-| Pruebas de aceptación   | Random Testing |
+| Pruebas de aceptación | Pruebas de regresión  |
 
 # Resultados
 
@@ -36,12 +38,19 @@ Probar la aplicación desde el emulador en un dispositivo.<br/>
 
 * Ejecución 
 
-* Flujo de navegación
+* Comparación
 
-## Aplicación modificada:
+## Defectos encontrados:
 
-* Ejecución 
+1. Mal direccionamiento de Front Page
+2. Mal direciconamiento de All Subredits
+3. Mal direccionamiento de Themes
+4. Opción de Account no funciona.
+5. No muestra etiquetas en las opciones de configuración
+6. Orden diferente para las opciones de About
+7. La opción What's new detiene la aplicación.
+8. La etiqueta View in External Browser es ahora View in MISO4208 Browser
+9. El tema de color Rojo lo pone como Fucsia.
+10. Al modificar el tema y dar atrás la aplicación se detiene.
 
-* Flujo de navegación
-
-
+En el siguiente [link] se explica como replicar los defectos.
