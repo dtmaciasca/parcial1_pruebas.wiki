@@ -3,4 +3,5 @@
    1. [Pruebas E2E](https://github.com/dtmaciasca/parcial1_pruebas/wiki/Estrategia-pruebas-E2E-(Todoist))
    1. [Pruebas BDT](https://github.com/dtmaciasca/parcial1_pruebas/wiki/Estrategia-de-pruebas-BDT-(Todoist))
 * [RedReader](https://github.com/dtmaciasca/parcial1-pruebas/redreader)
+   1. [Pruebas VRT](https://github.com/dtmaciasca/parcial1-pruebas/Estrategia-pruebas-Exploratorias-(RedReader))
    1. [Pruebas VRT](https://github.com/dtmaciasca/parcial1-pruebas/Estrategia-pruebas-VRT-(RedReader))
