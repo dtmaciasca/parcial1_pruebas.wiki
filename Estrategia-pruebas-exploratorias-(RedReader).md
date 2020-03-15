@@ -5,7 +5,7 @@
 
 ## Tiempo disponible para pruebas: 
 
-* 4 horas semanales de 2 personas. 
+* 2 horas semanales de 2 personas. 
 
 ## Recursos del proyecto: 
 
