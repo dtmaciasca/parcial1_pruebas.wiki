@@ -6,5 +6,5 @@ Presentado por:
 
 ## Contenido
 * [Todoist](https://github.com/dtmaciasca/parcial1_pruebas/wiki/Todoist) 
-* RedReader
+* [RedReader](https://github.com/dtmaciasca/parcial1_pruebas/wiki/RedReader)
 
