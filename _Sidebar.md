@@ -1,3 +1,6 @@
 * [Home](https://github.com/dtmaciasca/parcial1-pruebas/wiki)
 * [Todoist](https://github.com/dtmaciasca/pruebas-automaticas/todoist)
+   1. [Pruebas E2E](https://github.com/dtmaciasca/pruebas-automaticas/todoist)
+   1. [Pruebas BDT](https://github.com/dtmaciasca/pruebas-automaticas/todoist)
 * [RedReader](https://github.com/dtmaciasca/pruebas-automaticas/redreader)
+   1. [Pruebas VRT](https://github.com/dtmaciasca/pruebas-automaticas/todoist)
