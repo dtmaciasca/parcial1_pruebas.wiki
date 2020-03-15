@@ -18,11 +18,8 @@ Adquirir conocimiento de las funcionalidades de la aplicación. <br/>
 Realizar las pruebas exploratorias de forma manual. <br/>
 Realizar pruebas exploratorias a la versión limpia.<br/>
 Probar la aplicación desde el emulador en un dispositivo.<br/>
-Realizar las pruebas de las funcionalidades Core.<br/>
 
 # Funcionalidades a probar 
-
-Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia:  
 
 * Front Page
 * All Subreddits
@@ -35,3 +32,7 @@ Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores d
 | Nivel de prueba  | Tipo de prueba  |
 |---|---|
 | Pruebas de aceptación   | Pruebas exploratorias  |
+
+# Resultados
+
+
