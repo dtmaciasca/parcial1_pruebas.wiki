@@ -11,28 +11,38 @@
 
 * Máquina local windows y Mac
 * Emulador Android Studio
+* Droidbot
  
 # Objetivos del proceso de pruebas.
 
 Adquirir conocimiento de las funcionalidades de la aplicación. <br/>
-Realizar las pruebas exploratorias de forma manual. <br/>
-Realizar pruebas exploratorias a la versión limpia.<br/>
+Realizar pruebas de exploración sistemática/GUI Ripping con la herramienta Droidbot. <br/>
+Realizar pruebas a la versión limpia y a la modifica.<br/>
 Probar la aplicación desde el emulador en un dispositivo.<br/>
 
 # Funcionalidades a probar 
 
-* Front Page
-* All Subreddits
-* Accounts
-* Themes
-* Settings
+* Ejecución de eventos que siguen una heurística. 
 
 # Tipos y niveles de pruebas
 
 | Nivel de prueba  | Tipo de prueba  |
 |---|---|
 | Pruebas de aceptación   | Pruebas exploratorias  |
+| Pruebas de aceptación   | Random Testing |
 
 # Resultados
+
+## Aplicación limpia
+
+* Ejecución 
+
+* Flujo de navegación
+
+## Aplicación modificada:
+
+* Ejecución 
+
+* Flujo de navegación
 
 
