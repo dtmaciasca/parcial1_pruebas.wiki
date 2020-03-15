@@ -5,6 +5,6 @@ Presentado por:
 * Deisy Tatiana Macias Cárdenas
 
 ## Contenido
-* [Todoist] (https://github.com/dtmaciasca/parcial1_pruebas/wiki/Todoist) 
+* [Todoist](https://github.com/dtmaciasca/parcial1_pruebas/wiki/Todoist) 
 * RedReader
 
