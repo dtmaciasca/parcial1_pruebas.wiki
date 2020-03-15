@@ -1,0 +1,47 @@
+# Descripción de la app
+
+
+# Contexto de ejecución 
+
+## Tiempo disponible para pruebas: 
+
+* 1.5 horas semanales de 2 personas. 
+
+## Recursos del proyecto: 
+
+* Máquina local windows y Mac
+* Aplicación VRT
+ 
+# Objetivos del proceso de pruebas.
+
+Adquirir conocimiento de las funcionalidades de la aplicación. <br/>
+Realizar pruebas de exploración sistemática/GUI Ripping con la herramienta Droidbot. <br/>
+Realizar pruebas a la versión limpia y a la modifica.<br/>
+Probar la aplicación desde el emulador en un dispositivo.<br/>
+
+# Funcionalidades a probar 
+
+* Ejecución de eventos que siguen una heurística. 
+
+# Tipos y niveles de pruebas
+
+| Nivel de prueba  | Tipo de prueba  |
+|---|---|
+| Pruebas de aceptación   | Pruebas exploratorias  |
+| Pruebas de aceptación   | Random Testing |
+
+# Resultados
+
+## Aplicación limpia
+
+* Ejecución 
+
+* Flujo de navegación
+
+## Aplicación modificada:
+
+* Ejecución 
+
+* Flujo de navegación
+
+
