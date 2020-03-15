@@ -54,3 +54,9 @@ Aplicación multiplataforma que permite organizar las tareas de manera sencilla,
 
 **Nivel de prueba:** Pruebas de aceptación <br/>
 **Tipo de prueba:** Pruebas E2E 
+
+# Resultados
+
+Link de las pruebas:
+Ejecución:
+
