@@ -20,6 +20,7 @@ Adquirir conocimiento de las funcionalidades de la aplicación. <br/>
 Realizar pruebas de exploración sistemática/GUI Ripping con la herramienta Droidbot. <br/>
 Realizar pruebas a la versión limpia y a la modifica.<br/>
 Probar la aplicación desde el emulador en un dispositivo.<br/>
+Utilizar una heurística que no toma en cuenta entrar a todos los artículos.
 
 # Funcionalidades a probar 
 
