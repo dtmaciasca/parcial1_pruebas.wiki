@@ -5,3 +5,4 @@
 * [RedReader](https://github.com/dtmaciasca/parcial1_pruebas/wiki/RedReader)
    1. [Pruebas Random](https://github.com/dtmaciasca/parcial1_pruebas/wiki/Estrategia-pruebas-random-(RedReader))
    1. [Pruebas VRT](https://github.com/dtmaciasca/parcial1_pruebas/wiki/Estrategia-pruebas-VRT-(RedReader))
+   1. [Defectos](https://github.com/dtmaciasca/parcial1_pruebas/wiki/Defectos-RedReader)
