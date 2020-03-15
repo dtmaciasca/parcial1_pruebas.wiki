@@ -4,7 +4,7 @@ Presentado por:
 * Ingrid Dayana Romero Melgarejo
 * Deisy Tatiana Macias Cárdenas
 
-## Aplicación Todoist: 
-
-## Aplicación Móvil
+## Contenido
+* Todoist: 
+* RedReader
 
