@@ -53,4 +53,4 @@ Seleccionar los screenshots a comparar.
 9. El tema de color Rojo lo pone como Fucsia.
 10. Al modificar el tema y dar atrás la aplicación se detiene.
 
-En el siguiente [link] se explica como replicar los defectos.
+En el siguiente [link](https://github.com/dtmaciasca/parcial1_pruebas/wiki/Defectos-RedReader) se explica como replicar los defectos.
