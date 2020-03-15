@@ -38,6 +38,7 @@ Utilizar una heurística que no toma en cuenta entrar a todos los artículos.
 ## Aplicación limpia
 
 * Ejecución 
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/Limpia.gif?raw=true)
 
 * Flujo de navegación
 ![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/Navegabilidad_lim.jpg?raw=true)
@@ -45,6 +46,7 @@ Utilizar una heurística que no toma en cuenta entrar a todos los artículos.
 ## Aplicación modificada:
 
 * Ejecución 
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/Modificada.gif?raw=true)
 
 * Flujo de navegación
 ![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/Navegabilidad_mod.jpg?raw=true)
