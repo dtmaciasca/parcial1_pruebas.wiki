@@ -41,6 +41,7 @@ Utilizar una heurística que no toma en cuenta entrar a todos los artículos.
 
 * Flujo de navegación
 
+
 ## Aplicación modificada:
 
 * Ejecución 
