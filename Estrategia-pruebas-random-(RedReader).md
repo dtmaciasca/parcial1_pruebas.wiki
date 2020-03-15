@@ -40,12 +40,12 @@ Utilizar una heurística que no toma en cuenta entrar a todos los artículos.
 * Ejecución 
 
 * Flujo de navegación
-
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/Navegabilidad_lim.jpg?raw=true)
 
 ## Aplicación modificada:
 
 * Ejecución 
 
 * Flujo de navegación
-
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/Navegabilidad_mod.jpg?raw=true)
 
