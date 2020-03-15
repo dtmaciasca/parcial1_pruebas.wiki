@@ -8,6 +8,7 @@
 **Resultado esperado**: Muestre la página de Front Page <br/>
 
 **Resultado obtenido**: Muestra la página de All Subredits
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/resultado/2R.png)
 
 # 2. Mal direccionamiento de All Subredits
 
@@ -18,6 +19,7 @@
 **Resultado esperado**: Muestre la página de All Subredits <br/>
 
 **Resultado obtenido**: Muestra la página de Front Page
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/resultado/3R.png)
 
 # 3. Mal direccionamiento de Themes
 
@@ -29,6 +31,7 @@
 **Resultado esperado**: Muestre el cuadro de diálogo de Themes <br/>
 
 **Resultado obtenido**: Muestra el cuadro de diálogo de Accounts
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/resultado/1R.png)
 
 # 4. Opción de Accounts no funciona.
 
@@ -40,6 +43,7 @@
 **Resultado esperado**: Muestre el cuadro de diálogo de Accounts <br/>
 
 **Resultado obtenido**: No muestra nada.
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/resultado/5R.png)
 
 # 5. No muestra etiquetas en las opciones de configuración.
 
@@ -53,6 +57,7 @@
 **Resultado esperado**: Muestre la descripción de las opciones. <br/>
 
 **Resultado obtenido**: No muestra la descripción de todas las opciones.
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/resultado/6R.png)
 
 # 6. Orden diferente para las opciones de About
 
@@ -66,6 +71,7 @@
 **Resultado esperado**: Muestre las opciones en el orden Version, What's New y license. <br/>
 
 **Resultado obtenido**: Muestra las descripción de todas las opciones.
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/resultado/7R.png)
 
 # 7. La opción What's new detiene la aplicación.
 
@@ -79,6 +85,7 @@
 **Resultado esperado**: Muestre el cuadro de diálogo de What's New. <br/>
 
 **Resultado obtenido**: No hace nada.
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/resultado/8R.png)
 
 # 8. La etiqueta View in External Browser es ahora View in MISO4208 Browser.
 
@@ -92,6 +99,9 @@
 **Resultado esperado**: Muestra todas las opciones correctamente. <br/>
 
 **Resultado obtenido**: No muestra la opcion View in External Browser, sino View in MISO4208 Browser.
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/resultado/9R.png)
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/resultado/10R.png)
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/resultado/11R.png)
 
 # 9. El tema de color Rojo lo pone como Fucsia.
 
@@ -101,6 +111,7 @@
 **Resultado esperado**: Muestra el color del tema seleccionado. <br/>
 
 **Resultado obtenido**: El tema que muestra no es el seleccionado.
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/resultado/12R.png)
 
 # 10. Al dar atrás desde Settings la aplicación se detiene.
 
@@ -117,6 +128,7 @@
 **Resultado esperado**: Vuelve a la página principal. <br/>
 
 **Resultado obtenido**: Cierra la aplicación inesperadamente.
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/resultado/13R.png)
 
 # 11. No muestra la etiqueta Subscribed Subreddits
 
@@ -126,4 +138,4 @@
 **Resultado esperado**: Ver la etiqueta Subscribed Subreddits. <br/>
 
 **Resultado obtenido**: No muestra la etiqueta Subscribed Subreddits.
-
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/RedReader/reporte/resultado/1R.png)
