@@ -52,5 +52,6 @@ Seleccionar los screenshots a comparar.
 8. La etiqueta View in External Browser es ahora View in MISO4208 Browser
 9. El tema de color Rojo lo pone como Fucsia.
 10. Al modificar el tema y dar atrás la aplicación se detiene.
+11. No muestra la etiqueta Subscribed Subreddits
 
 En el siguiente [link](https://github.com/dtmaciasca/parcial1_pruebas/wiki/Defectos-RedReader) se explica como replicar los defectos.
