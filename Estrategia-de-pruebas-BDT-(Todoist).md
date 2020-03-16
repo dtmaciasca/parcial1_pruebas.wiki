@@ -19,16 +19,10 @@ Aplicación multiplataforma que permite organizar las tareas de manera sencilla,
 
 # Funcionalidades a probar
 
-## Tarea
 * Agregar tarea
-* Añadir tarea rápidamente
 * Editar tarea
-* Eliminar tarea
-
-## Proyecto 
+* Completar tarea
 * Agregar proyecto
-* Editar proyecto
-* Eliminar proyecto
 
 # Tipos y niveles prueba
 
