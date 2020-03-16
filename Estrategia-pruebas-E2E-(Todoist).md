@@ -35,7 +35,6 @@ Aplicación multiplataforma que permite organizar las tareas de manera sencilla,
 
 ## Proyecto 
 * Agregar proyecto
-* Editar proyecto
 * Eliminar proyecto
 * Ordenar
 * Añadir sección
