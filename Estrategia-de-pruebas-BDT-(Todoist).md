@@ -30,3 +30,4 @@ Aplicación multiplataforma que permite organizar las tareas de manera sencilla,
 **Tipo de prueba:** Pruebas E2E 
 
 # Ejecución de las pruebas:
+![](https://github.com/dtmaciasca/parcial1_pruebas/blob/master/todoist/bdt.gif?raw=true)
