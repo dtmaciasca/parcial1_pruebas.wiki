@@ -5,5 +5,5 @@ Un cliente no oficial de código abierto para reddit. Sus principales caracterí
 **Aplicación android**: https://play.google.com/store/apps/details?id=org.quantumbadger.redreader&hl=es
 
 # Pruebas
-* [Exploratorias](https://github.com/dtmaciasca/parcial1_pruebas/wiki/Estrategia-pruebas-exploratorias-(RedReader))
+* [Random](https://github.com/dtmaciasca/parcial1_pruebas/wiki/Estrategia-pruebas-random-(RedReader))
 * [VRT](https://github.com/dtmaciasca/parcial1_pruebas/wiki/Estrategia-pruebas-VRT-(RedReader))
